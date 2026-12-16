@@ -23,9 +23,12 @@ export default function AboutPage() {
       <section>
         <h2>What we do</h2>
         <p>
-          We curate beautiful, meaningful gifts — flowers, cakes, jewelry, fragrances, keepsakes and more — and deliver them with your
-          personal message. Shop in US dollars, pay securely, and send your gift anywhere in the{" "}
-          {AVAILABLE_DESTINATIONS.map((d) => d.name).join(" or the ")}, with more destinations on the way.
+          <p>
+  We curate beautiful, meaningful gifts including flowers, cakes, jewelry, fragrances,
+  keepsakes and more and deliver them with your personal message. Shop in US
+  dollars, pay securely, and send your gift anywhere in the world.
+</p>
+
         </p>
       </section>
       <section>
